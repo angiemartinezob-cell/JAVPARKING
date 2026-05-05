@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Salida de Vehículo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Salida de Vehículo</h1>
+        <p>Ingrese la placa para finalizar</p>
+    </header>
+
+    <div class="formulario">
+
+        <label>Placa del vehículo</label>
+        <input type="text" id="placaSalida" placeholder="Ej: ABC123" style="text-transform: uppercase;">
+
+        <br><br>
+
+        <button class="btnAccion" onclick="buscarVehiculo()">Buscar</button>
+
+        <div id="mensaje"></div>
+
+    </div>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>

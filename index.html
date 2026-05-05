@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>JAV Parking System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <div class="tituloLogo">
+                <img src="images/parking-2.png" class="icono">
+                <h1>JAV Parking System</h1>
+                <img src="images/parking-1.png" class="icono">
+            </div>
+            <p>Smart Parking for Shopping Centers</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <h2 class="titulo">Seleccione su tipo de vehículo</h2>
+
+        <div class="vehiculos">
+            <div onclick="seleccionarTipo('carro')" class="btnVehiculo" style="cursor: pointer;">
+                <img src="images/car.png">
+                <p>Carro</p>
+            </div>
+
+            <div onclick="seleccionarTipo('moto')" class="btnVehiculo" style="cursor: pointer;">
+                <img src="images/motorbike.png">
+                <p>Moto</p>
+            </div>
+
+            <div onclick="seleccionarTipo('bici')" class="btnVehiculo" style="cursor: pointer;">
+                <img src="images/track-bicycle.png">
+                <p>Bicicleta</p>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 40px;">
+            <button class="btnSecundario" onclick="accesoAdmin()" style="cursor: pointer; background-color: #333; color: white;">Acceso Administrador</button>
+        </div>
+    </div>
+
+    <script>
+        function accesoAdmin() {
+            const pin = prompt("Ingrese el PIN de seguridad (Pista: 1234):");
+            if (pin === "1234") { 
+                // Guardamos en la sesión que somos admin para darle permisos luego
+                sessionStorage.setItem("rol", "admin");
+                window.location.href = "admin.html";
+            } else if (pin !== null) { // Si no le dio a "Cancelar"
+                alert("PIN incorrecto. Acceso denegado.");
+            }
+        }
+    </script>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

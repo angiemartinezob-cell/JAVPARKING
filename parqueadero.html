@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Mapa del Parqueadero</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Mapa del Parqueadero</h1>
+        <p>Seleccione un espacio disponible</p>
+    </header>
+
+   <div class="parking" id="contenedorMapa">
+        <div class="space libre" id="espacio-A1" onclick="seleccionar(event,'A1')">A1</div>
+        <div class="space libre" id="espacio-A2" onclick="seleccionar(event,'A2')">A2</div>
+        <div class="space libre" id="espacio-A3" onclick="seleccionar(event,'A3')">A3</div>
+        <div class="space libre" id="espacio-A4" onclick="seleccionar(event,'A4')">A4</div>
+        <div class="space libre" id="espacio-A5" onclick="seleccionar(event,'A5')">A5</div>
+
+        <div class="space libre" id="espacio-B1" onclick="seleccionar(event,'B1')">B1</div>
+        <div class="space libre" id="espacio-B2" onclick="seleccionar(event,'B2')">B2</div>
+        <div class="space libre" id="espacio-B3" onclick="seleccionar(event,'B3')">B3</div>
+        <div class="space libre" id="espacio-B4" onclick="seleccionar(event,'B4')">B4</div>
+        <div class="space libre" id="espacio-B5" onclick="seleccionar(event,'B5')">B5</div>
+
+        <div class="space libre" id="espacio-C1" onclick="seleccionar(event,'C1')">C1</div>
+        <div class="space libre" id="espacio-C2" onclick="seleccionar(event,'C2')">C2</div>
+        <div class="space libre" id="espacio-C3" onclick="seleccionar(event,'C3')">C3</div>
+        <div class="space libre" id="espacio-C4" onclick="seleccionar(event,'C4')">C4</div>
+        <div class="space libre" id="espacio-C5" onclick="seleccionar(event,'C5')">C5</div>
+    </div>
+
+
+    <br><br>
+
+    <div style="text-align:center">
+        <p id="espacioSeleccionado"></p>
+        <a href="salida.html" class="btnVehiculo">Ir a salida</a>
+    </div>
+
+    <script src="script.js"></script>
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>

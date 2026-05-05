@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Vehículo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Registro de Vehículo</h1>
+        <p>Ingreso al parqueadero</p>
+    </header>
+
+    <div class="formulario">
+        <h2>Ingrese los datos del vehículo</h2>
+
+        <label>Placa del vehículo</label>
+        <input type="text" id="placa" placeholder="Ej: ABC123" style="text-transform: uppercase;">
+
+        <label>Tipo de vehículo</label>
+        <input type="text" id="tipoVehiculo" readonly>
+
+        <label>Hora de entrada</label>
+        <input type="time" id="horaEntrada">
+
+        <br><br>
+
+        <div style="display: flex; flex-direction: column; gap: 15px; align-items: center;">
+            <button type="button" class="btnLila" onclick="registroAutomatico()">1. Asignar Espacio Automáticamente</button>
+            <button type="button" class="btnLila" onclick="prepararRegistroManual()">2. Elegir Espacio en el Mapa</button>
+            <a href="index.html" class="btnLila">Cancelar y Volver</a>
+        </div>
+
+    </div>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Panel de Control - Admin</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <div class="tituloLogo">
+            <img src="images/parking-2.png" class="icono">
+            <h1>Panel de Administración</h1>
+            <img src="images/parking-1.png" class="icono">
+        </div>
+        <p>Centro de Mando JAV Parking</p>
+    </div>
+</header>
+
+<div class="container">
+    
+    <div class="vehiculos" style="margin-bottom: 30px;">
+        <a href="index.html" class="btnVehiculo" style="width: 120px; padding: 15px;">
+            <p>🏠 Ir al Inicio</p>
+        </a>
+        <a href="salida.html" class="btnVehiculo" style="width: 120px; padding: 15px;">
+            <p>💰 Cobrar Salida</p>
+        </a>
+        <a href="parqueadero.html" class="btnVehiculo" style="width: 120px; padding: 15px;">
+            <p>🗺️ Ver Mapa Real</p>
+        </a>
+        <a href="reportes.html" class="btnVehiculo" style="width: 120px; padding: 15px;">
+            <p>📊 Ver Reportes</p>
+        </a>
+    </div>
+
+    <hr>
+
+    <h2 class="titulo">Configurar Tarifas (Por Hora)</h2>
+    <div style="background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); max-width: 500px; margin: auto;">
+        <label>Tarifa Carro ($)</label>
+        <input type="number" id="carro" placeholder="Ej: 4000" style="width: 90%; padding: 10px; margin-bottom: 10px;">
+        <label>Tarifa Moto ($)</label>
+        <input type="number" id="moto" placeholder="Ej: 3000" style="width: 90%; padding: 10px; margin-bottom: 10px;">
+        <label>Tarifa Bici ($)</label>
+        <input type="number" id="bici" placeholder="Ej: 2000" style="width: 90%; padding: 10px; margin-bottom: 10px;">
+        <button class="btnAccion" onclick="guardarTarifas()">Guardar Tarifas</button>
+    </div>
+
+    <hr>
+
+    <h2 class="titulo">Vehículos Activos en el Parqueadero</h2>
+    <table border="1" id="tablaVehiculos" style="width: 100%; text-align: center; background: white;">
+        <thead>
+            <tr style="background-color: #1e88e5; color: white;">
+                <th style="padding: 10px;">Placa</th>
+                <th>Tipo</th>
+                <th>Hora Entrada</th>
+                <th>Espacio</th>
+            </tr>
+        </thead>
+        <tbody>
+            </tbody>
+    </table>
+
+</div>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
